@@ -30,6 +30,12 @@ A: This is very similar to the above solution, but slightly different...
 
 ---
 
+__Q: GOG Galaxy doesn't cloud sync my game saves when I'm launching from OSOL. What gives?__
+
+A: This is an intentional feature in GOG Galaxy; if an executable is running inside the game directory it will not cloud sync. The solution is to not put the OSOL exe inside the directory of the Game exe when launching it from GOG Galaxy through OSOL.
+
+---
+
 __Q: Is there a way to run a command before and/or after a game is launched through OSOL?__
 
 A: Yes, there is, in the OSOL ini file you'll find four lines for `PreLaunchExec` and `PostGameExec`. They will call a command before the Game is called and after the Game exits (before the launcher is closed).
