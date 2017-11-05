@@ -42,6 +42,6 @@ A: Yes, there is a line in the OSOL ini for this: `PostGameWaitTime` and it adju
 
 ---
 
-__Q: I have an older machine and OSOL tries to launch the game before the launcher has loaded, how do I prevent this?__
+__Q: I have an older machine and OSOL tries to launch the game before the launcher has loaded. How do I prevent this?__
 
 A: You can adjust OSOL's launching timeouts in the OSOL ini. There are two you'll want to change: `PreGameOverlayWaitTime` and `PreGameLauncherWaitTime`. Simply increase them (in seconds) until the problem goes away.
