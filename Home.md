@@ -3,14 +3,16 @@
 __Q: How do I get GOG Galaxy, OSOL, and Steam to play nicely with each other?__
 
 A: You'll need to do several things...
+
 1. Set the Launcher and Game EXE paths as normal (using `GalaxyClient.exe` as the launcher in this case)
-2. Set your `LauncherMode=LauncherOnly` in the OSOL ini file created after running OSOL for the first time
+2. Set your `LauncherMode=LauncherOnly` in the OSOL ini file (created in the directory with the OSOL exe after running for the first time)
 3. Grab the GOG `gameId` from the `goglog.ini` in your installed game directory's first line (without [ and ] brackets)
 4. Change your LauncherArgs to look something like this: `LauncherArgs=/command=runGame /gameId=1495134320 /path=D:\Games\GOG Games\The Witcher 3 Wild Hunt GOTY\bin\x64\witcher3.exe`
 ---
 __Q: How do I get Battle.net games like Destiny 2, Overwatch, and Diablo III to work with OSOL and Steam?__
 
 A: This is very similar to the above solution, but slightly different...
+
 1. Make sure you're using the right Launcher EXE (`Battle.net.exe` in this case)
 2. Set your `LauncherMode=LauncherOnly` in the OSOL ini file
 3. Change your `LauncherURI` to one of the following strings:
@@ -25,3 +27,21 @@ A: This is very similar to the above solution, but slightly different...
 | Overwatch            | battlenet://ow   |
 | Diablo 3             | battlenet://d3   |
 | Destiny 2            | battlenet://dst2 |
+
+---
+
+__Q: Is there a way to run a command before and/or after a game is launched through OSOL?__
+
+A: Yes, there is, in the OSOL ini file you'll find four lines for `PreLaunchExec` and `PostGameExec`. They will call a command before the Game is called and after the Game exits (before the launcher is closed).
+
+---
+
+__Q: Can I adjust the waiting period in OSOL so my game saves will sync before the launcher is closed?__
+
+A: Yes, there is a line in the OSOL ini for this: `PostGameWaitTime` and it adjusts in seconds. You'll most likely want it set to 30 seconds or more depending on the speed of your internet connection.
+
+---
+
+__Q: I have an older machine and OSOL tries to launch the game before the launcher has loaded, how do I prevent this?__
+
+A: You can adjust OSOL's launching timeouts in the OSOL ini. There are two you'll want to change: `PreGameOverlayWaitTime` and `PreGameLauncherWaitTime`. Simply increase them (in seconds) until the problem goes away.
