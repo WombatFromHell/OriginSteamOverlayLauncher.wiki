@@ -1,5 +1,11 @@
 # FAQ and Launcher Specific Instructions
 
+__Q: How do I get Uplay and OSOL to work together?__
+
+A: You'll need to point your `LauncherPath` to the file path of `upc.exe` instead of `Uplay.exe` so OSOL can track the UPlay launcher.
+
+---
+
 __Q: How do I get GOG Galaxy, OSOL, and Steam to play nicely with each other?__
 
 A: You'll need to do several things...
@@ -8,7 +14,17 @@ A: You'll need to do several things...
 2. Set your `LauncherMode=LauncherOnly` in the OSOL ini file (created in the directory with the OSOL exe after running for the first time)
 3. Grab the GOG `gameId` (without [ and ] brackets) from the first line of `goglog.ini` in the root directory of your installed GOG game
 4. Change your `LauncherArgs` to look something like this: `LauncherArgs=/command=runGame /gameId=1495134320 /path=D:\Games\GOG Games\The Witcher 3 Wild Hunt GOTY\bin\x64\witcher3.exe`
+
 ---
+
+__Q: I can't get Destiny 2 to work with Steam using OSOL! What gives?__
+
+A: By design, Destiny 2 blocks all attempts by third party software to hook an overlay into it including Steam's Big Picture Mode. You must use either [GloSC](https://github.com/Alia5/GloSC)* or the Desktop Mode of BPM in order to control Destiny 2 with your Steam Controller or Steam Input supported device.
+
+_* There is an outstanding bug with GloSC and the latest versions of the Steam beta client that prevents Steam from working properly by forcing the Steam Controller into Lizard Mode when launching any games through the GloSC Launcher._
+
+---
+
 __Q: How do I get Battle.net games like Destiny 2, Overwatch, and Diablo III to work with OSOL and Steam?__
 
 A: This is very similar to the above solution, but slightly different...
