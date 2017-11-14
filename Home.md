@@ -19,9 +19,13 @@ A: You'll need to do several things...
 
 __Q: I can't get Destiny 2 to work with Steam using OSOL! What gives?__
 
-A: By design, Destiny 2 blocks all attempts by third party software to hook an overlay into it including Steam's Big Picture Mode. You must use either [GloSC](https://github.com/Alia5/GloSC)* or the Desktop Mode of BPM in order to control Destiny 2 with your Steam Controller or Steam Input supported device.
+A: By design, Destiny 2 blocks all attempts by third party software to hook an overlay into it including Steam's Big Picture Mode. You must use either [GloSC](https://github.com/Alia5/GloSC) or the Desktop Mode of BPM in order to control Destiny 2 with your Steam Controller or Steam Input supported device.
 
-_* There is an outstanding bug with GloSC and the latest versions of the Steam beta client that prevents Steam from working properly by forcing the Steam Controller into Lizard Mode when launching any games through the GloSC Launcher._
+Assuming you're using GloSC (highly recommended for Destiny 2):
+  - Simply setup OSOL as normal following the instructions below
+  - Add OSOL to GloSC as if it were a game
+  - Use GloSC to add the newly created profile to Steam
+  - Launch the Destiny 2 OSOL shortcut from Steam as you would any other game
 
 ---
 
@@ -30,7 +34,7 @@ __Q: How do I get Battle.net games like Destiny 2, Overwatch, and Diablo III to 
 A: This is very similar to the above solution, but slightly different...
 
 1. Make sure you're using the right Launcher EXE (`Battle.net.exe` in this case)
-2. Set your `LauncherMode=LauncherOnly` in the OSOL ini file
+2. Set your `LauncherMode=URI` in the OSOL ini file
 3. Change your `LauncherURI` to one of the following strings:
 
 | Game                 | LauncherURI      |
