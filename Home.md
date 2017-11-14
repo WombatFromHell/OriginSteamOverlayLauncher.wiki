@@ -22,7 +22,7 @@ __Q: I can't get Destiny 2 to work with Steam using OSOL! What gives?__
 A: By design, Destiny 2 blocks all attempts by third party software to hook an overlay into it including Steam's Big Picture Mode. You must use either [GloSC](https://github.com/Alia5/GloSC) or the Desktop Mode of BPM in order to control Destiny 2 with your Steam Controller or Steam Input supported device.
 
 Assuming you're using GloSC (highly recommended for Destiny 2):
-  - Simply setup OSOL as normal following the instructions below
+  - Simply setup OSOL as normal following the normal instructions (plus the instructions below)
   - Add OSOL to GloSC as if it were a game
   - Use GloSC to add the newly created profile to Steam
   - Launch the Destiny 2 OSOL shortcut from Steam as you would any other game
