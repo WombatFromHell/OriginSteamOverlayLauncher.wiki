@@ -46,7 +46,7 @@ A: This is very similar to the above solution, but slightly different...
 | Starcraft Remastered | battlenet://scr  |
 | Overwatch            | battlenet://ow   |
 | Diablo 3             | battlenet://d3   |
-| Destiny 2            | battlenet://dst2 |
+| Destiny 2            | battlenet://DST2 |
 
 ---
 
