@@ -1,5 +1,16 @@
 # FAQ and Launcher Specific Instructions
 
+__Q: How do I launch Rainbow Six: Siege with BattleEye through OSOL?__
+
+A: It should only take a few simple steps:
+1. Make sure you're using at least [OSOL v1.06a](https://github.com/WombatFromHell/OriginSteamOverlayLauncher/releases/download/v1.06a/OriginSteamOverlayLauncher-v1.06a.zip)
+2. Setup OSOL normally, selecting your `RainbowSix_BE.exe` executable, then change the `MonitorPath` in the INI to the path of `RainbowSix.exe`
+3. Run OSOL as you normally would and it should work
+
+Note: This process should also work for any other games that use their own launcher to launch a different executable.
+
+---
+
 __Q: How do I get Uplay and OSOL to work together?__
 
 A: You'll need to point your `LauncherPath` to the file path of `upc.exe` instead of `Uplay.exe` so OSOL can track the UPlay launcher.
