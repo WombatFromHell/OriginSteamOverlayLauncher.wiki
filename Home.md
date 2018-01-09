@@ -17,6 +17,14 @@ Be aware that there is a tradeoff for this: _**FreeSync support will not work if
 
 ---
 
+__Q: Can I use emulators with OSOL to run support utilities or master launchers through Steam?__
+
+A: Yes! As of v1.06c you can simply add your support utility as the launcher executable (very important!) and the master launcher as the game executable.
+
+An example of this would be Cemu and [Steam Controller Gyro for CemuHook (by FrogTheFrog)](https://github.com/FrogTheFrog/steam-gyro-for-cemuhook); simply set ```Steam Gyro For Cemuhook.exe``` as the launcher executable, and ```Cemu.exe``` as the game executable with the appropriate arguments for your game. OSOL will manage the support utility before and after the game is launched/exited.
+
+---
+
 __Q: How do I launch Rainbow Six: Siege with BattleEye through OSOL?__
 
 A: It should only take a few simple steps:
