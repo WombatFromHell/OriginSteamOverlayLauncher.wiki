@@ -97,6 +97,18 @@ A: This is an intentional feature in GOG Galaxy; if an executable is running ins
 
 ---
 
+__Q: How can I stop OSOL from restarting my launcher?__
+
+A: Go into your OSOL INI file and change ```ReLaunch=True``` to ```ReLaunch=False```
+
+---
+
+__Q: How can I stop OSOL from killing my launcher when the game exits?__
+
+A: Go into your OSOL INI file and change ```DoNotClose=False``` to ```DoNotClose=True```
+
+---
+
 __Q: Is there a way to run a command before and/or after a game is launched through OSOL?__
 
 A: Yes, there is, in the OSOL ini file you'll find four lines for `PreLaunchExec` and `PostGameExec`. They will call a command before the Game is called and after the Game exits (before the launcher is closed).
