@@ -28,7 +28,7 @@ An example of this would be Cemu and [Steam Controller Gyro for CemuHook (by Fro
 __Q: How do I launch Rainbow Six: Siege with BattleEye through OSOL?__
 
 A: It should only take a few simple steps:
-1. Make sure you're using at least [OSOL v1.06a](https://github.com/WombatFromHell/OriginSteamOverlayLauncher/releases/download/v1.06a/OriginSteamOverlayLauncher-v1.06a.zip)
+1. Make sure you're using at least [OSOL v1.06a](https://github.com/WombatFromHell/OriginSteamOverlayLauncher/releases)
 2. Setup OSOL normally, selecting your `RainbowSix_BE.exe` executable, then change the `MonitorPath` in the INI to the path of `RainbowSix.exe`
 3. Run OSOL as you normally would and it should work
 
