@@ -29,10 +29,10 @@ If the launcher meets these requirements you can do the following to enable ```C
 
 1) Set the OSOL INI option ```CommandlineProxy=True```
 2) Launch and exit the launcher and game once via OSOL
-3) Check the OSOL INI's ```DetectedCommandline``` to make sure the token was properly copied
-5) Launch OSOL to double check that the game will launch properly with the copied token
-
-One caveat to this method is that in order for OSOL to pick up a new token you will need to remove the contents of the ```DetectedCommandline``` option and relaunch once to copy the new token from the launched game arguments.
+3) Check the OSOL log or the INI's ```DetectedCommandline``` option to make sure the token was properly copied
+4) Launch OSOL to double check that the game will launch properly with the copied token
+5) You can now leave ```CommandlineProxy=True`` and the launcher will automatically be skipped
+6) When you need a fresh token simply remove the value of ```DetectedCommandline``` and repeat from step 2 above
 
 ---
 
