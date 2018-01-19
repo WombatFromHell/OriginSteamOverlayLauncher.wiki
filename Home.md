@@ -19,7 +19,7 @@ Be aware that there is a tradeoff for this: _**FreeSync support will not work if
 
 __Q: Can I use a launcher that authenticates the game using a token (ex: Escape from Tarkov and some MMORPGs) with OSOL?__
 
-A: As of v1.06f, sometimes this will work as long as the launcher/game fulfills certain requirements:
+A: As of v1.06h, sometimes this will work as long as the launcher/game fulfills certain requirements:
 
 1) If the game has a launcher it must be a different (separate) executable from the game
 2) Games that do not have a launcher that require authentication in-game will **NOT** work with this method
