@@ -19,11 +19,11 @@ Be aware that there is a tradeoff for this: _**FreeSync support will not work if
 
 __Q: Can I use a launcher that authenticates the game using a token (ex: Escape from Tarkov and some MMORPGs) with OSOL?__
 
-A: As of v1.06f, sometimes this will work as long as the launcher fulfills certain requirements:
+A: As of v1.06f, sometimes this will work as long as the launcher/game fulfills certain requirements:
 
-1) The launcher must not change its token upon every login.
-2) The launcher and game executable must be separate processes with different names.
-3) The launcher must copy its token as a commandline string tacked onto the valid game executable (you can view this in Windows Task Manager by adding a "Command line" column in the Details tab by right-clicking the sortable column header).
+1) If the game has a launcher it must be a different (separate) executable from the game
+2) Games that do not have a launcher that require authentication in-game will **NOT** work with this method
+3) The launcher must copy its token as a commandline string tacked onto the valid game executable (you can view this in Windows Task Manager by adding a "Command line" column in the Details tab by right-clicking the sortable column header)
 
 If the launcher meets these requirements you can do the following to enable ```CommandlineProxy```:
 
