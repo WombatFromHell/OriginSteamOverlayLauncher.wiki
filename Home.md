@@ -132,6 +132,8 @@ __Q: Is there a way to run a command before and/or after a game is launched thro
 
 A: Yes, there is, in the OSOL ini file you'll find four lines for `PreLaunchExec` and `PostGameExec`. They will call a command before the Game is called and after the Game exits (before the launcher is closed).
 
+**NOTE:** As of v1.06j you can now choose whether to run ```PreLaunchExec``` and ```PostGameExec``` with elevated privileges by changing ```ElevateExternals``` in the INI.
+
 ---
 
 __Q: Can I adjust the waiting period in OSOL so my game saves will sync before the launcher is closed?__
