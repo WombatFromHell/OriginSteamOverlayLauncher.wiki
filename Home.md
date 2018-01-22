@@ -93,7 +93,7 @@ If the launcher meets these requirements you can do the following to enable ```C
 5) You can now leave ```CommandlineProxy=True``` and the launcher will automatically be skipped
 6) When you need a fresh token simply remove the value of ```DetectedCommandline``` and repeat from step 2 above
 
-**NOTE: _Escape from Tarkov_ was changed as of build ```0.6.0.861``` such that you are required to launch the game through the game's launcher._**
+**NOTE: _Escape from Tarkov_ was changed as of build ```0.6.0.861``` such that you are required to launch the game through the game's launcher.**
 
 
 # Emulator and Master Launcher instructions
