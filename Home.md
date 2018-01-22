@@ -1,3 +1,42 @@
+# Battle.net
+
+__Q: How do I get Battle.net games like Destiny 2, Overwatch, and Diablo III to work with OSOL and Steam?__
+
+A: You'll need to modify `LauncherMode` in the INI:
+
+1. Make sure you're using the right Launcher EXE (`Battle.net.exe` in this case)
+2. Set your `LauncherMode=URI` in the OSOL ini file
+3. Change your `LauncherURI` to one of the following strings:
+
+| Game                 | LauncherURI      |
+| -------------------- | ---------------- |
+| Heroes of the Storm  | battlenet://hots |
+| World of Warcraft    | battlenet://wow  |
+| Hearthstone          | battlenet://hs   |
+| Starcraft 2          | battlenet://sc2  |
+| Starcraft Remastered | battlenet://scr  |
+| Overwatch            | battlenet://ow   |
+| Diablo 3             | battlenet://d3   |
+| Destiny 2            | battlenet://DST2 |
+
+---
+
+__Q: I can't get Destiny 2 to work with Steam using OSOL!__
+
+A: By design, Destiny 2 blocks all attempts by third party software to hook an overlay into it including Steam's Big Picture Mode. You must use either [GloSC](https://alia5.github.io/GloSC/) or a Desktop configuration (in BPM or Steam controller settings) in order to control Destiny 2 with your Steam Controller or Steam Input supported device.
+
+Assuming you're using GloSC (highly recommended for Destiny 2):
+  - Simply setup OSOL as normal following the normal instructions (plus the instructions above)
+  - Add OSOL to GloSC as if it were a game
+  - Use GloSC to add the newly created profile to Steam
+  - Launch the Destiny 2 OSOL shortcut from Steam as you would any other game
+
+If you're using a Desktop config:
+  - Customize your Desktop config with the keyboard & mouse bindings for Destiny 2
+  - Simply setup OSOL as normal following the normal instructions (plus the instructions above)
+  - Launch the Destiny 2 OSOL shortcut from Steam as you would any other game
+
+
 # Authenticating Launchers
 ### (Examples are: Escape from Tarkov and some MMORPGs)
 
@@ -62,42 +101,3 @@ A: You'll need to do several things...
 __Q: GOG Galaxy doesn't cloud sync my game saves when I'm launching from OSOL. What gives?__
 
 A: This is an intentional feature in GOG Galaxy; if an executable is running inside the game directory it will not cloud sync. The solution is to not put the OSOL exe inside the directory of the Game exe when launching it from GOG Galaxy through OSOL.
-
-
-# Battle.net
-
-__Q: How do I get Battle.net games like Destiny 2, Overwatch, and Diablo III to work with OSOL and Steam?__
-
-A: You'll need to modify `LauncherMode` in the INI:
-
-1. Make sure you're using the right Launcher EXE (`Battle.net.exe` in this case)
-2. Set your `LauncherMode=URI` in the OSOL ini file
-3. Change your `LauncherURI` to one of the following strings:
-
-| Game                 | LauncherURI      |
-| -------------------- | ---------------- |
-| Heroes of the Storm  | battlenet://hots |
-| World of Warcraft    | battlenet://wow  |
-| Hearthstone          | battlenet://hs   |
-| Starcraft 2          | battlenet://sc2  |
-| Starcraft Remastered | battlenet://scr  |
-| Overwatch            | battlenet://ow   |
-| Diablo 3             | battlenet://d3   |
-| Destiny 2            | battlenet://DST2 |
-
----
-
-__Q: I can't get Destiny 2 to work with Steam using OSOL!__
-
-A: By design, Destiny 2 blocks all attempts by third party software to hook an overlay into it including Steam's Big Picture Mode. You must use either [GloSC](https://alia5.github.io/GloSC/) or a Desktop configuration (in BPM or Steam controller settings) in order to control Destiny 2 with your Steam Controller or Steam Input supported device.
-
-Assuming you're using GloSC (highly recommended for Destiny 2):
-  - Simply setup OSOL as normal following the normal instructions (plus the instructions above)
-  - Add OSOL to GloSC as if it were a game
-  - Use GloSC to add the newly created profile to Steam
-  - Launch the Destiny 2 OSOL shortcut from Steam as you would any other game
-
-If you're using a Desktop config:
-  - Customize your Desktop config with the keyboard & mouse bindings for Destiny 2
-  - Simply setup OSOL as normal following the normal instructions (plus the instructions above)
-  - Launch the Destiny 2 OSOL shortcut from Steam as you would any other game
