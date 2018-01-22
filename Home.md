@@ -20,7 +20,6 @@ If the launcher meets these requirements you can do the following to enable ```C
 
 
 # Emulators
-***
 
 __Q: Can I use emulators with OSOL to run support utilities or master launchers through Steam?__
 
@@ -30,7 +29,6 @@ An example of this would be Cemu and [Steam Controller Gyro for CemuHook (by Fro
 
 
 # UPlay
-***
 
 __Q: How do I get Uplay and OSOL to work together?__
 
@@ -49,7 +47,6 @@ Note: This process should also work for any other games that use their own launc
 
 
 # GOG Galaxy
-***
 
 __Q: How do I get GOG Galaxy, OSOL, and Steam to play nicely with each other?__
 
@@ -68,7 +65,6 @@ A: This is an intentional feature in GOG Galaxy; if an executable is running ins
 
 
 # Battle.net
-***
 
 __Q: How do I get Battle.net games like Destiny 2, Overwatch, and Diablo III to work with OSOL and Steam?__
 
