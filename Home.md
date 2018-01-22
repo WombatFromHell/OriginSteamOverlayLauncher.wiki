@@ -1,4 +1,5 @@
-# FAQ and Launcher Specific Instructions
+# Authenticating Launchers (Escape from Tarkov and some MMORPGs)
+***
 
 __Q: Can I use a launcher that authenticates the game using a token (ex: Escape from Tarkov and some MMORPGs) with OSOL?__
 
@@ -17,13 +18,23 @@ If the launcher meets these requirements you can do the following to enable ```C
 5) You can now leave ```CommandlineProxy=True``` and the launcher will automatically be skipped
 6) When you need a fresh token simply remove the value of ```DetectedCommandline``` and repeat from step 2 above
 
----
+
+# Emulators
+***
 
 __Q: Can I use emulators with OSOL to run support utilities or master launchers through Steam?__
 
 A: Yes! As of v1.06e you can simply add your support utility as the launcher executable (very important!) and the master launcher as the game executable.
 
 An example of this would be Cemu and [Steam Controller Gyro for CemuHook (by FrogTheFrog)](https://github.com/FrogTheFrog/steam-gyro-for-cemuhook); simply set ```Steam Gyro For Cemuhook.exe``` as the launcher executable, and ```Cemu.exe``` as the game executable with the appropriate arguments for your game. OSOL will manage the support utility before and after the game is launched/exited.
+
+
+# UPlay
+***
+
+__Q: How do I get Uplay and OSOL to work together?__
+
+A: You'll need to point your `LauncherPath` to the file path of `upc.exe` instead of `Uplay.exe` so OSOL can track the UPlay launcher.
 
 ---
 
@@ -36,13 +47,9 @@ A: It should only take a few simple steps:
 
 Note: This process should also work for any other games that use their own launcher to launch a different executable.
 
----
 
-__Q: How do I get Uplay and OSOL to work together?__
-
-A: You'll need to point your `LauncherPath` to the file path of `upc.exe` instead of `Uplay.exe` so OSOL can track the UPlay launcher.
-
----
+# GOG Galaxy
+***
 
 __Q: How do I get GOG Galaxy, OSOL, and Steam to play nicely with each other?__
 
@@ -55,22 +62,13 @@ A: You'll need to do several things...
 
 ---
 
-__Q: I can't get Destiny 2 to work with Steam using OSOL! What gives?__
+__Q: GOG Galaxy doesn't cloud sync my game saves when I'm launching from OSOL. What gives?__
 
-A: By design, Destiny 2 blocks all attempts by third party software to hook an overlay into it including Steam's Big Picture Mode. You must use either [GloSC](https://alia5.github.io/GloSC/) or a Desktop configuration (in BPM or Steam controller settings) in order to control Destiny 2 with your Steam Controller or Steam Input supported device.
+A: This is an intentional feature in GOG Galaxy; if an executable is running inside the game directory it will not cloud sync. The solution is to not put the OSOL exe inside the directory of the Game exe when launching it from GOG Galaxy through OSOL.
 
-Assuming you're using GloSC (highly recommended for Destiny 2):
-  - Simply setup OSOL as normal following the normal instructions (plus the instructions below)
-  - Add OSOL to GloSC as if it were a game
-  - Use GloSC to add the newly created profile to Steam
-  - Launch the Destiny 2 OSOL shortcut from Steam as you would any other game
 
-If you're using a Desktop config:
-  - Customize your Desktop config with the keyboard & mouse bindings for Destiny 2
-  - Simply setup OSOL as normal following the normal instructions (plus the instructions below)
-  - Launch the Destiny 2 OSOL shortcut from Steam as you would any other game
-
----
+# Battle.net
+***
 
 __Q: How do I get Battle.net games like Destiny 2, Overwatch, and Diablo III to work with OSOL and Steam?__
 
@@ -93,38 +91,17 @@ A: You'll need to modify `LauncherMode` in the INI:
 
 ---
 
-__Q: GOG Galaxy doesn't cloud sync my game saves when I'm launching from OSOL. What gives?__
+__Q: I can't get Destiny 2 to work with Steam using OSOL!__
 
-A: This is an intentional feature in GOG Galaxy; if an executable is running inside the game directory it will not cloud sync. The solution is to not put the OSOL exe inside the directory of the Game exe when launching it from GOG Galaxy through OSOL.
+A: By design, Destiny 2 blocks all attempts by third party software to hook an overlay into it including Steam's Big Picture Mode. You must use either [GloSC](https://alia5.github.io/GloSC/) or a Desktop configuration (in BPM or Steam controller settings) in order to control Destiny 2 with your Steam Controller or Steam Input supported device.
 
----
+Assuming you're using GloSC (highly recommended for Destiny 2):
+  - Simply setup OSOL as normal following the normal instructions (plus the instructions above)
+  - Add OSOL to GloSC as if it were a game
+  - Use GloSC to add the newly created profile to Steam
+  - Launch the Destiny 2 OSOL shortcut from Steam as you would any other game
 
-__Q: How can I stop OSOL from restarting my launcher?__
-
-A: Go into your OSOL INI file and change ```ReLaunch=True``` to ```ReLaunch=False```
-
----
-
-__Q: How can I stop OSOL from killing my launcher when the game exits?__
-
-A: Go into your OSOL INI file and change ```DoNotClose=False``` to ```DoNotClose=True```
-
----
-
-__Q: Is there a way to run a command before and/or after a game is launched through OSOL?__
-
-A: Yes, there is, in the OSOL ini file you'll find four lines for `PreLaunchExec` and `PostGameExec`. They will call a command before the Game is called and after the Game exits (before the launcher is closed).
-
-**NOTE:** As of v1.06j you can now choose whether to run ```PreLaunchExec``` and ```PostGameExec``` with elevated privileges by changing ```ElevateExternals``` in the INI.
-
----
-
-__Q: Can I adjust the waiting period in OSOL so my game saves will sync before the launcher is closed?__
-
-A: Yes, there is a line in the OSOL ini for this: `PostGameWaitTime` and it adjusts in seconds. You'll most likely want it set to 30 seconds or more depending on the speed of your internet connection.
-
----
-
-__Q: I have an older machine and OSOL tries to launch the game before the launcher has loaded. How do I prevent this?__
-
-A: You can adjust OSOL's launching timeouts in the OSOL ini. There are two you'll want to change: `PreGameOverlayWaitTime` and `PreGameLauncherWaitTime`. Simply increase them (in seconds) until the problem goes away.
+If you're using a Desktop config:
+  - Customize your Desktop config with the keyboard & mouse bindings for Destiny 2
+  - Simply setup OSOL as normal following the normal instructions (plus the instructions above)
+  - Launch the Destiny 2 OSOL shortcut from Steam as you would any other game
