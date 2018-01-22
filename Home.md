@@ -1,7 +1,7 @@
 # Authenticating Launchers
 ### (Examples are: Escape from Tarkov and some MMORPGs)
 
-__Q: Can I use a launcher that authenticates the game using a token (ex: Escape from Tarkov and some MMORPGs) with OSOL?__
+__Q: Can I use OSOL to bypass a launcher that authenticates the game using a token?__
 
 A: As of v1.06h, sometimes this will work as long as the launcher/game fulfills certain requirements:
 
