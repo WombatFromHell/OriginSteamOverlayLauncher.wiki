@@ -1,3 +1,5 @@
+# Steam Overlay Troubleshooting and Tips
+
 __Q: BPM won't show the overlay and/or my controller config doesn't work in-game. Help!__
 
 A: Make sure you've checked the following:
