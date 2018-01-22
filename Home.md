@@ -1,5 +1,4 @@
 # Authenticating Launchers (Escape from Tarkov and some MMORPGs)
-***
 
 __Q: Can I use a launcher that authenticates the game using a token (ex: Escape from Tarkov and some MMORPGs) with OSOL?__
 
