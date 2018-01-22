@@ -1,3 +1,8 @@
+__Q: Can OSOL minimize the launcher automatically when I launch a game?__
+
+A: Yes, set ```MinimizeLauncher=True``` in the INI
+
+---
 
 __Q: How can I stop OSOL from restarting my launcher?__
 
