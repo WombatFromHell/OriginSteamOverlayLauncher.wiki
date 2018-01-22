@@ -94,7 +94,7 @@ If the launcher meets these requirements you can do the following to enable ```C
 6) When you need a fresh token simply remove the value of ```DetectedCommandline``` and repeat from step 2 above
 
 
-# Emulator and Emulator Master Launcher instructions
+# Emulator and Master Launcher instructions
 
 __Q: Can I use emulators with OSOL to run support utilities or master launchers through Steam?__
 
