@@ -105,6 +105,6 @@ An example of this would be Cemu and [Steam Controller Gyro for CemuHook (by Fro
 
 # OSOL as a standalone launcher (game only)
 
-__Q: Can I use OSOL to run pre/post game commandlines or scripts as a sort-of standalone launcher?__
+__Q: Can I use OSOL to run pre/post game commands or scripts as a sort-of standalone launcher?__
 
 A: Yes, absolutely! As of v1.06j, OSOL has support for running commands (optionally, with elevated privileges via the ```ElevateExternals``` INI option) before and after a chosen game using the ```PreLaunchExec``` and ```PostGameExec``` INI options.
