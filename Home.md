@@ -37,36 +37,6 @@ If you're using a Desktop config:
   - Launch the Destiny 2 OSOL shortcut from Steam as you would any other game
 
 
-# Authenticating Launchers
-### (Examples are: Escape from Tarkov and some MMORPGs)
-
-__Q: Can I use OSOL to bypass a launcher that authenticates the game using a token?__
-
-A: As of v1.06h, sometimes this will work as long as the launcher/game fulfills certain requirements:
-
-1) If the game has a launcher it must be a different (separate) executable from the game
-2) Games that do not have a launcher that require authentication in-game will **NOT** work with this method
-3) The launcher must copy its token as a commandline string tacked onto the valid game executable (you can view this in Windows Task Manager by adding a "Command line" column in the Details tab by right-clicking the sortable column header)
-
-If the launcher meets these requirements you can do the following to enable ```CommandlineProxy```:
-
-1) Set the OSOL INI option ```CommandlineProxy=True```
-2) Launch and exit the launcher and game once via OSOL
-3) Check the OSOL log or the INI's ```DetectedCommandline``` option to make sure the token was properly copied
-4) Launch OSOL to double check that the game will launch properly with the copied token
-5) You can now leave ```CommandlineProxy=True``` and the launcher will automatically be skipped
-6) When you need a fresh token simply remove the value of ```DetectedCommandline``` and repeat from step 2 above
-
-
-# Emulators
-
-__Q: Can I use emulators with OSOL to run support utilities or master launchers through Steam?__
-
-A: Yes! As of v1.06e you can simply add your support utility as the launcher executable (very important!) and the master launcher as the game executable.
-
-An example of this would be Cemu and [Steam Controller Gyro for CemuHook (by FrogTheFrog)](https://github.com/FrogTheFrog/steam-gyro-for-cemuhook); simply set ```Steam Gyro For Cemuhook.exe``` as the launcher executable, and ```Cemu.exe``` as the game executable with the appropriate arguments for your game. OSOL will manage the support utility before and after the game is launched/exited.
-
-
 # UPlay
 
 __Q: How do I get Uplay and OSOL to work together?__
@@ -101,3 +71,33 @@ A: You'll need to do several things...
 __Q: GOG Galaxy doesn't cloud sync my game saves when I'm launching from OSOL. What gives?__
 
 A: This is an intentional feature in GOG Galaxy; if an executable is running inside the game directory it will not cloud sync. The solution is to not put the OSOL exe inside the directory of the Game exe when launching it from GOG Galaxy through OSOL.
+
+
+# Authenticating Launchers
+### (Examples are: Escape from Tarkov and some MMORPGs)
+
+__Q: Can I use OSOL to bypass a launcher that authenticates the game using a token?__
+
+A: As of v1.06h, sometimes this will work as long as the launcher/game fulfills certain requirements:
+
+1) If the game has a launcher it must be a different (separate) executable from the game
+2) Games that do not have a launcher that require authentication in-game will **NOT** work with this method
+3) The launcher must copy its token as a commandline string tacked onto the valid game executable (you can view this in Windows Task Manager by adding a "Command line" column in the Details tab by right-clicking the sortable column header)
+
+If the launcher meets these requirements you can do the following to enable ```CommandlineProxy```:
+
+1) Set the OSOL INI option ```CommandlineProxy=True```
+2) Launch and exit the launcher and game once via OSOL
+3) Check the OSOL log or the INI's ```DetectedCommandline``` option to make sure the token was properly copied
+4) Launch OSOL to double check that the game will launch properly with the copied token
+5) You can now leave ```CommandlineProxy=True``` and the launcher will automatically be skipped
+6) When you need a fresh token simply remove the value of ```DetectedCommandline``` and repeat from step 2 above
+
+
+# Emulators
+
+__Q: Can I use emulators with OSOL to run support utilities or master launchers through Steam?__
+
+A: Yes! As of v1.06e you can simply add your support utility as the launcher executable (very important!) and the master launcher as the game executable.
+
+An example of this would be Cemu and [Steam Controller Gyro for CemuHook (by FrogTheFrog)](https://github.com/FrogTheFrog/steam-gyro-for-cemuhook); simply set ```Steam Gyro For Cemuhook.exe``` as the launcher executable, and ```Cemu.exe``` as the game executable with the appropriate arguments for your game. OSOL will manage the support utility before and after the game is launched/exited.
