@@ -1,4 +1,4 @@
-# Battle.net
+# Battle.net instructions
 
 __Q: How do I get Battle.net games like Destiny 2, Overwatch, and Diablo III to work with OSOL and Steam?__
 
@@ -37,7 +37,7 @@ If you're using a Desktop config:
   - Launch the Destiny 2 OSOL shortcut from Steam as you would any other game
 
 
-# UPlay
+# UPlay instructions
 
 __Q: How do I get Uplay and OSOL to work together?__
 
@@ -55,7 +55,7 @@ A: It should only take a few simple steps:
 Note: This process should also work for any other games that use their own launcher to launch a different executable.
 
 
-# GOG Galaxy
+# GOG Galaxy instructions
 
 __Q: How do I get GOG Galaxy, OSOL, and Steam to play nicely with each other?__
 
@@ -73,7 +73,7 @@ __Q: GOG Galaxy doesn't cloud sync my game saves when I'm launching from OSOL. W
 A: This is an intentional feature in GOG Galaxy; if an executable is running inside the game directory it will not cloud sync. The solution is to not put the OSOL exe inside the directory of the Game exe when launching it from GOG Galaxy through OSOL.
 
 
-# Authenticating Launchers
+# Authenticating Launcher instructions
 ### (Examples are: Escape from Tarkov and some MMORPGs)
 
 __Q: Can I use OSOL to bypass a launcher that authenticates the game using a token?__
@@ -94,10 +94,17 @@ If the launcher meets these requirements you can do the following to enable ```C
 6) When you need a fresh token simply remove the value of ```DetectedCommandline``` and repeat from step 2 above
 
 
-# Emulators
+# Emulator and Emulator Master Launcher instructions
 
 __Q: Can I use emulators with OSOL to run support utilities or master launchers through Steam?__
 
 A: Yes! As of v1.06e you can simply add your support utility as the launcher executable (very important!) and the master launcher as the game executable.
 
 An example of this would be Cemu and [Steam Controller Gyro for CemuHook (by FrogTheFrog)](https://github.com/FrogTheFrog/steam-gyro-for-cemuhook); simply set ```Steam Gyro For Cemuhook.exe``` as the launcher executable, and ```Cemu.exe``` as the game executable with the appropriate arguments for your game. OSOL will manage the support utility before and after the game is launched/exited.
+
+
+# OSOL as a standalone launcher (game only)
+
+__Q: Can I use OSOL to run pre/post game commandlines or scripts as a sort-of standalone launcher?__
+
+A: Yes, absolutely! As of v1.06j, OSOL has support for running commands (optionally, with elevated privileges via the ```ElevateExternals``` INI option) before and after a chosen game using the ```PreLaunchExec``` and ```PostGameExec``` INI options.
