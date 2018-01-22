@@ -1,4 +1,3 @@
-# OSOL related troubleshooting
 
 __Q: How can I stop OSOL from restarting my launcher?__
 
