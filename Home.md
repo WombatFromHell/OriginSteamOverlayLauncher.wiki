@@ -74,7 +74,7 @@ A: This is an intentional feature in GOG Galaxy; if an executable is running ins
 
 
 # Authenticating Launcher instructions
-### (Examples are: Escape from Tarkov and some MMORPGs)
+###### (Examples are: Escape from Tarkov and some MMORPGs)
 
 __Q: Can I use OSOL to bypass a launcher that authenticates the game using a token?__
 
