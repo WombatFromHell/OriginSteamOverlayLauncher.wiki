@@ -10,6 +10,12 @@ A: Go into your OSOL INI file and change ```ReLaunch=True``` to ```ReLaunch=Fals
 
 ---
 
+__Q: My game requires its launcher to be running in the background! How can I force OSOL to run ```LauncherPath``` when using ```CommandlineProxy```?__
+
+A: As of release v1.06k, you can go into your OSOL INI file and change ```ForceLauncher=False``` to ```ForceLauncher=True```. This will override ```CommandlineProxy``` so that the launcher will run before the game does.
+
+---
+
 __Q: How can I stop OSOL from killing my launcher when the game exits?__
 
 A: Go into your OSOL INI file and change ```DoNotClose=False``` to ```DoNotClose=True```
