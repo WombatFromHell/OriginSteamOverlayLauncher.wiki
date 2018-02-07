@@ -2,7 +2,7 @@
 
 __Q: I have multiple games that I use with OSOL, how can I update all the OSOL exe's when OSOL is updated?__
 
-A: Until work is finished on the INI manager feature in OSOL you can put the OSOL exe file in a directory with a batch file that contains something like the following, removing the ```rem``` before the path you want to copy OSOL to, and adding your own game paths:
+A: Until work is finished on the INI manager feature in OSOL you can put the OSOL exe file in a directory with a batch file (```OSOL-updater.cmd``` for instance) that contains something like the following, removing the ```rem``` before the path you want to copy OSOL to, and adding your own game paths:
 ```
 @ECHO OFF
 SET OSOLPRE=copy /y OriginSteamOverlayLauncher.exe
