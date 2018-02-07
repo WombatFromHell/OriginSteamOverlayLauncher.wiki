@@ -1,3 +1,24 @@
+---
+
+__Q: I have multiple games that I use with OSOL, how can I update all the OSOL exe's when OSOL is updated?__
+A: Until work is finished on the INI manager feature in OSOL you can put the OSOL exe file in a directory with a batch file that contains something like the following, removing the ```rem``` before the path you want to copy OSOL to, and adding your own game paths:
+```
+@ECHO OFF
+SET OSOLPRE=copy /y OriginSteamOverlayLauncher.exe
+rem
+rem Installed games you're using right now:
+rem
+%OSOLPRE% "C:\Games\Destiny 2"
+%OSOLPRE% "C:\Games\Mirror's Edge Catalyst"
+%OSOLPRE% "C:\Games\Tom Clancy's Rainbow Six Siege"
+rem
+rem Uninstalled games you might want to play in the future:
+rem
+rem %OSOLPRE% "C:\Games\An Uninstalled Game"
+```
+
+---
+
 __Q: Can OSOL minimize the launcher automatically when I launch a game?__
 
 A: Yes, set ```MinimizeLauncher=True``` in the INI
