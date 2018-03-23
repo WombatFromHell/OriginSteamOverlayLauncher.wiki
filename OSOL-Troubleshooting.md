@@ -1,3 +1,7 @@
+__Q: I experience crashes when running OSOL. I'm running windows 7. Help!__
+
+A: If you experience crashes when starting OSOL and are running Windows 7, make sure you install the .NET 4.7.1 Redistributable found [here](https://www.microsoft.com/en-us/download/details.aspx?id=56115).
+
 ---
 
 __Q: I have multiple games that I use with OSOL, how can I update all the OSOL exe's when OSOL is updated?__
