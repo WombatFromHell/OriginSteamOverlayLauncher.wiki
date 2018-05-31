@@ -1,4 +1,4 @@
-# Epic Games Launcher (Fortnight et al)
+# Epic Launcher instructions
 
 __Q: How do I launch Fortnight from Steam and have OSOL manage the Epic Games Launcher?__
 
