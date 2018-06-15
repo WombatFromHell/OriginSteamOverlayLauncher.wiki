@@ -16,6 +16,7 @@ A: As of v1.07, yes - there is! You'll want to use ```GameProcessAffinity``` and
 * RealTime
 
 In addition, the timing for when these commands will be executed after the game process launches is controlled by the ```PostGameCommandWaitTime``` option in the INI (set in seconds from when OSOL attaches to the game process).
+
 ---
 
 __Q: Is there a way to force OSOL to close itself right after a game launches?__
