@@ -1,3 +1,29 @@
+__Q: Is there a way I can set the Priority and CPU Affinity for the game process?__
+
+A: As of v1.07, yes - there is! You'll want to use ```GameProcessAffinity``` and ```GameProcessPriority``` respectively. The easiest way to use ```GameProcessAffinity``` is to set a string of digits representing the cores you want the process to use separate by commas (without spaces) like so: ```GameProcessAffinity=0,2,4,6```. There are also several plain-text shortcuts for common configurations such as:
+
+* DisableHT (only use half the logical cores of the system to avoid hyperthreading)
+* QuadCore (use the first four cores)
+* DualCore (use the first two cores)
+* You may also use a number or a hexadecimal to specify the cores you want to use (see [this image](https://drive.google.com/file/d/1CLmdwyXYTs9EQ27Mco0GEgmW2tnHoW3K/preview) for how to get this value)
+
+```GameProcessPriority``` works similarly except the priorities that can be set are as follows (e.g. ```GameProcessPriority=AboveNormal```):
+
+* Idle
+* BelowNormal
+* AboveNormal
+* High
+* RealTime
+
+In addition, the timing for when these commands will be executed after the game process launches is controlled by the ```PostGameCommandWaitTime``` option in the INI (set in seconds from when OSOL attaches to the game process).
+---
+
+__Q: Is there a way to force OSOL to close itself right after a game launches?__
+
+A: Yes. You want the ```TerminateOSOLUponLaunch``` option. Set it to ```True``` and OSOL will kill itself after launching a game/monitor process, or in the event that the GamePath/MonitorPath is not set it will die after the launcher spawns.
+
+---
+
 __Q: I experience crashes when running OSOL. I'm running windows 7. Help!__
 
 A: If you experience crashes when starting OSOL and are running Windows 7, make sure you install the .NET 4.7.1 Redistributable found [here](https://www.microsoft.com/en-us/download/details.aspx?id=56115).
