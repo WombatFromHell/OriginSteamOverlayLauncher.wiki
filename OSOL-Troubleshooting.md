@@ -2,10 +2,10 @@ __Q: Is there a way I can set the Priority and CPU Affinity for the game process
 
 A: As of v1.07, yes - there is! You'll want to use ```GameProcessAffinity``` and ```GameProcessPriority``` respectively. The easiest way to use ```GameProcessAffinity``` is to set a string of digits representing the cores you want the process to use separate by commas (without spaces) like so: ```GameProcessAffinity=0,2,4,6```. There are also several plain-text shortcuts for common configurations such as:
 
-* DisableHT (only use half the logical cores of the system to avoid hyperthreading)
-* QuadCore (use the first four cores)
-* DualCore (use the first two cores)
-* You may also use a number or a hexadecimal to specify the cores you want to use (see [this image](https://drive.google.com/file/d/1CLmdwyXYTs9EQ27Mco0GEgmW2tnHoW3K/preview) for how to get this value)
+* ```DisableHT``` (only use half the logical cores of the system to avoid hyperthreading)
+* ```QuadCore``` (use the first four cores)
+* ```DualCore``` (use the first two cores)
+* You may also use a number or a hexadecimal (ex: ```0xAA```) to specify the cores you want to use (see [this image](https://drive.google.com/file/d/1CLmdwyXYTs9EQ27Mco0GEgmW2tnHoW3K/preview) for how to get this value)
 
 ```GameProcessPriority``` works similarly except the priorities that can be set are as follows (e.g. ```GameProcessPriority=AboveNormal```):
 
