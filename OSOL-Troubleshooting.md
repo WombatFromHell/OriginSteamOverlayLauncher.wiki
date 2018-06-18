@@ -31,6 +31,22 @@ A: If you experience crashes when starting OSOL and are running Windows 7, make 
 
 ---
 
+__Q: Can I replace a Steam launched game with OSOL (to take advantage of OSOL's pre/post-launch features)?__
+
+A: Yes, but only if the game itself does not have an embedded launcher (i.e. if it has it's own game executable it will work). Something like the following will work:
+
+* Rename the game executable to something else, say ```Game.exe``` becomes ```LaunchedGame.exe```
+* Copy OSOL to the game executable's directory and rename it to the original game executable name, like: ```Game.exe```
+* Now you have ```Game.exe``` (which is actually OSOL) and ```LaunchedGame.exe``` (which is the real game executable) in the same directory
+* Launch OSOL and choose -only- the game executable (in this case, ```LaunchedGame.exe```). Simply cancel out of the Launcher path chooser dialog.
+* Launch your game via Steam. That's it!
+
+**NOTE**: there are two possible downsides to doing this (AFAIK) - firstly, Steam's background game updater will most likely overwrite the OSOL executable when a new game update comes out, and secondly, some anti-cheat mechanisms may give false positives due to the game executable not being named the same as their internal manifest (unconfirmed).
+
+The 100% safe thing to do is to just make a shortcut to OSOL that launches the game rather than doing it entirely through Steam. You do you, though.
+
+---
+
 __Q: I have multiple games that I use with OSOL, how can I update all the OSOL exe's when OSOL is updated?__
 
 A: Until work is finished on the INI manager feature in OSOL you can put the OSOL exe file in a directory with a batch file (```OSOL-updater.cmd``` for instance) that contains something like the following, removing the ```rem``` before the path you want to copy OSOL to, and adding your own game paths:
