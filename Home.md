@@ -60,12 +60,19 @@ A: You'll need to point your `LauncherPath` to the file path of `upc.exe` instea
 __Q: How do I launch Rainbow Six: Siege with BattleEye through OSOL?__
 
 A: It should only take a few simple steps:
-1. Make sure you're using at least [OSOL v1.06a](https://github.com/WombatFromHell/OriginSteamOverlayLauncher/releases)
+1. Make sure you're using at least [OSOL v1.06a](https://github.com/WombatFromHell/OriginSteamOverlayLauncher/releases) or higher
 2. Setup OSOL normally, selecting your `RainbowSix_BE.exe` executable, then change the `MonitorPath` in the INI to the path of `RainbowSix.exe`
 3. Run OSOL as you normally would and it should work
 
 Note: This process should also work for any other games that use their own launcher to launch a different executable.
 
+---
+
+__Q: I can't seem to get the overlay to work with Rainbow Six: Siege (UPlay version)__
+
+A: This is likely because of how BattlEye (UPlay) prevents Steam's D3D API hooks. You may need to use [GloSC](https://alia5.github.io/GloSC/) and then follow similar instructions as for Destiny 2 above.
+
+---
 
 # GOG Galaxy instructions
 
