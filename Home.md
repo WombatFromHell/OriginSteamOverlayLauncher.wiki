@@ -2,7 +2,7 @@
 
 __Q: How do I launch Fortnight from Steam and have OSOL manage the Epic Games Launcher?__
 
-A: Simply add the `FortniteClient-Win64-Shipping.exe` as your game executable, and the Epic launcher EXE path as your Launcher executable in OSOL. Then add the OSOL executable to your Steam client as a non-Steam game.
+A: Use the path to `FortniteClient-Win64-Shipping.exe` (under `PATH-TO-FORTNITE\FortniteGame\Binaries\Win64`) as your game executable, and the path to `EpicGamesLauncher.exe` (under `%PROGRAMFILES(X86)%\Epic Games\Launcher\Portal\Binaries\Win64`) as your Launcher executable in OSOL. Then add the OSOL executable to your Steam client as a non-Steam game.
 
 Note: If you have difficulties with the Epic Games Launcher overlay you may have to disable it (this applies more for AMD GPU users) when launching Fortnight via Steam.
 
