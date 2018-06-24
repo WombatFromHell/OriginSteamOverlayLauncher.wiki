@@ -29,7 +29,7 @@ A: You'll need to modify `LauncherMode` in the INI:
 | Diablo 3             | battlenet://D3   |
 | Destiny 2            | battlenet://DST2 |
 
-**Update for Battle.net client as of Nov. 2017:** You'll also need to be using OSOL v1.07b or higher, and set the OSOL INI option ```SendEnterToLauncher=True``` (due to a bug in the Battle.net launcher).
+**Update for Battle.net client as of June 2018:** You'll also need to be using OSOL v1.07b or higher, and set the OSOL INI option ```SendEnterToLauncher=True``` (due to a bug in the Battle.net launcher).
 
 ---
 
