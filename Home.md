@@ -20,13 +20,13 @@ A: You'll need to modify `LauncherMode` in the INI:
 
 | Game                 | LauncherURI      |
 | -------------------- | ---------------- |
-| Heroes of the Storm  | battlenet://hots |
-| World of Warcraft    | battlenet://wow  |
-| Hearthstone          | battlenet://hs   |
-| Starcraft 2          | battlenet://sc2  |
-| Starcraft Remastered | battlenet://scr  |
-| Overwatch            | battlenet://ow   |
-| Diablo 3             | battlenet://d3   |
+| Heroes of the Storm  | battlenet://Hero |
+| World of Warcraft    | battlenet://WoW  |
+| Hearthstone          | battlenet://WTCG |
+| Starcraft 2          | battlenet://S2   |
+| Starcraft Remastered | battlenet://SCR  |
+| Overwatch            | battlenet://Pro  |
+| Diablo 3             | battlenet://D3   |
 | Destiny 2            | battlenet://DST2 |
 
 ---
