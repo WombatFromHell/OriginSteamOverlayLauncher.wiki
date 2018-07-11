@@ -12,25 +12,24 @@ Note: If you have difficulties with the Epic Games Launcher overlay you may have
 
 __Q: How do I get Battle.net games like Destiny 2, Overwatch, and Diablo III to work with OSOL and Steam?__
 
-A: You'll need to modify `LauncherMode` in the INI:
+A: (**As of release v1.07c**) You'll need to modify `LauncherArgs` in the INI:
 
-1. Make sure you're using the right Launcher EXE (`Battle.net.exe` in this case)
-2. Set your `LauncherMode=URI` in the OSOL ini file
-3. Change your `LauncherURI` to one of the following strings:
+1. Make sure you're using the right `LauncherPath` EXE (`Battle.net.exe` in this case)
+2. Fill in the correct `GamePath` (according to your particular game)
+3. Change your `LauncherArgs` to one of the following strings:
 
-| Game                 | LauncherURI      |
-| -------------------- | ---------------- |
-| Heroes of the Storm  | battlenet://Hero |
-| World of Warcraft    | battlenet://WoW  |
-| Hearthstone          | battlenet://WTCG |
-| Starcraft 2          | battlenet://S2   |
-| Starcraft Remastered | battlenet://SCR  |
-| Overwatch            | battlenet://Pro  |
-| Diablo 3             | battlenet://D3   |
-| Destiny 2            | battlenet://DST2 |
-| CoD:BO4 (exp.)       | battlenet://VIPR |
+| Game                 | LauncherArgs         |
+| -------------------- | -------------------- |
+| Heroes of the Storm  | --exec="launch Hero" |
+| World of Warcraft    | --exec="launch WoW"  |
+| Hearthstone          | --exec="launch WTCG" |
+| Starcraft 2          | --exec="launch S2"   |
+| Starcraft Remastered | --exec="launch S1"   |
+| Overwatch            | --exec="launch Pro"  |
+| Diablo 3             | --exec="launch D3"   |
+| Destiny 2            | --exec="launch DST2" |
+| CoD:BO4              | --exec="launch VIPR" |
 
-**Update for Battle.net client as of June 2018:** You'll also need to be using OSOL v1.07b or higher, and set the OSOL INI option ```SendEnterToLauncher=True``` (due to a bug in the Battle.net launcher).
 
 ---
 
