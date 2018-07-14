@@ -99,8 +99,8 @@ __Q: Can I use OSOL with native Steam games?__
 
 A: Yes. You may want/need to do this if you intend to take advantage of OSOL's CPU/Process Affinity and pre/post launch functionality when the game uses a third-party launcher (UPlay for instance). You'll need to do the following:
 
-1) Right click the game in the Steam library window, click "Create Desktop Shortcut"
-2) Right click the newly created game desktop shortcut (on your desktop) and "click Properties"
+1) Right click the game in the Steam library window - click "Create Desktop Shortcut"
+2) Right click the newly created game desktop shortcut (on your desktop) - click "Properties"
 3) Copy the contents of the "URL" field in the game shortcut. If you wish to use game-specific arguments you can do that in a later step
 4) Open your OSOL INI in the game directory - if this doesn't exist yet then run OSOL once within the game directory following the normal procedure
 5) Paste the contents of the "URL" field that you copied in step 3 into the `LauncherURI` option so that it looks something like: `LauncherURI=steam://rungameid/123456`
