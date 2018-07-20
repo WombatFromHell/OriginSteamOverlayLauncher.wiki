@@ -138,9 +138,19 @@ If the launcher meets these requirements you can do the following to enable ```C
 
 __Q: Can I use emulators with OSOL to run support utilities or master launchers through Steam?__
 
-A: Yes! As of v1.06e you can simply add your support utility as the launcher executable (very important!) and the master launcher as the game executable.
+A: Yes! As of v1.06e you can simply add your support utility as the launcher executable (very important!) and the emulator as the game executable (with appropriate `GameArgs` to launch your game upon startup).
 
-An example of this would be Cemu and [Steam Controller Gyro for CemuHook (by FrogTheFrog)](https://github.com/FrogTheFrog/steam-gyro-for-cemuhook); simply set ```Steam Gyro For Cemuhook.exe``` as the launcher executable, and ```Cemu.exe``` as the game executable with the appropriate arguments for your game. OSOL will manage the support utility before and after the game is launched/exited.
+---
+
+__Q: How can I use a pre-game utility with an emulator (like CEMU)?__
+
+A: Say you're using a utility like the Steam Controller Gyro for CemuHook utility (by @FrogTheFrog) to enable gyro functionality in CEMU and you want it to run before CEMU starts. Do the following:
+
+1) [Download the utility](https://github.com/FrogTheFrog/steam-gyro-for-cemuhook) and place it in anywhere you like, but rename it to `Steam Gyro For Cemuhook.exe`
+2) Run OSOL for the first time as normal, selecting the path to your `Cemu.exe` as your `GamePath`, and the path to `Steam Gyro For Cemuhook.exe` as your `LauncherPath`
+3) You can add `GameArgs` for Cemu to launch a particular game on startup by editing the OSOL INI, like: `GameArgs=-g <path to your game rpx file>`
+4) Add the OSOL executable to Steam as a non-Steam game and launch it from Steam as normal
+
 
 ---
 
