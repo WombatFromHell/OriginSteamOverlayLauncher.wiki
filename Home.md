@@ -39,6 +39,7 @@ A: By design, Destiny 2 blocks all attempts by third party software to hook an o
 
 Assuming you're using GloSC (highly recommended for Destiny 2):
   - Simply setup OSOL as normal following the normal instructions (plus the instructions above)
+  - NOTE: Make sure to select the path to `Destiny 2.exe` for `GamePath` -not- the Destiny 2 launcher!
   - Add OSOL to GloSC as if it were a game
   - Use GloSC to add the newly created profile to Steam
   - Launch the Destiny 2 OSOL shortcut from Steam as you would any other game
