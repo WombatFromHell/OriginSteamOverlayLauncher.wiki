@@ -12,7 +12,7 @@ Note: If you have difficulties with the Epic Games Launcher overlay you may have
 
 __Q: How do I get Battle.net games like Destiny 2, Overwatch, and Diablo III to work with OSOL and Steam?__
 
-A: (**As of release v1.07c**) You'll need to modify `LauncherArgs` in the INI:
+A: You'll need to modify `LauncherArgs` in the INI, but _make sure you're running OSOL v1.07d or above_:
 
 1. Make sure you're using the right `LauncherPath` EXE (`Battle.net.exe` in this case)
 2. Fill in the correct `GamePath` (according to your particular game)
