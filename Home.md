@@ -1,3 +1,11 @@
+# Special Cases
+
+__Q: Why do I get poor Steam overlay performance only when using OSOL with third-party launchers?__
+
+A: This is actually a bug with Steam's overlay when hooking into GPU accelerated launchers. To mitigate this performance issue you'll need to experiment with `PreGameLauncherWaitTime` in the OSOL .ini (found in the directory where it is run from). By default it is set to 12 seconds, lowering it (at first) to around 6 may reduce the performance issue in the overlay, but if it doesn't you might try raising the value above 12.
+
+---
+
 # Epic Launcher instructions
 
 __Q: How do I launch Fortnight from Steam and have OSOL manage the Epic Games Launcher?__
@@ -61,6 +69,7 @@ If you're using a Desktop config:
   - Simply setup OSOL as normal following the normal instructions (plus the instructions above)
   - Launch the Destiny 2 OSOL shortcut from Steam as you would any other game
 
+---
 
 # UPlay instructions
 
