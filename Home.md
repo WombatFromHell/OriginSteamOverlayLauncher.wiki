@@ -12,10 +12,10 @@ __Q: How do I launch Fortnight from Steam and have OSOL manage the Epic Games La
 
 A: You'll need to do the following:
 
-1) Use the path to `FortniteClient-Win64-Shipping.exe` (under `PATH-TO-FORTNITE\FortniteGame\Binaries\Win64`) as your game executable.
-2) Use the path to `EpicGamesLauncher.exe` (under `%PROGRAMFILES(X86)%\Epic Games\Launcher\Portal\Binaries\Win64`) as your Launcher executable in OSOL.
-3) Add the path to the OSOL executable you just configured to your Steam client as a non-Steam game.
-4) Next, you'll need to add/change the following lines in the OSOL .ini file (found in the same directory as the OSOL .exe):
+* Use the path to `FortniteClient-Win64-Shipping.exe` (under `PATH-TO-FORTNITE\FortniteGame\Binaries\Win64`) as your game executable.
+* Use the path to `EpicGamesLauncher.exe` (under `%PROGRAMFILES(X86)%\Epic Games\Launcher\Portal\Binaries\Win64`) as your Launcher executable in OSOL.
+* Add the path to the OSOL executable you just configured to your Steam client as a non-Steam game.
+* Next, you'll need to add/change the following lines in the OSOL .ini file (found in the same directory as the OSOL .exe):
 
 ```
 LauncherURI=com.epicgames.launcher://apps/Fortnite?action=launch&silent=true
@@ -42,9 +42,9 @@ __Q: How do I get Battle.net games like Destiny 2, Overwatch, and Diablo III to 
 
 A: You'll need to modify `LauncherArgs` in the INI, but _make sure you're running OSOL v1.07d or above_:
 
-1. Make sure you're using the right `LauncherPath` EXE (`Battle.net.exe` in this case)
-2. Fill in the correct `GamePath` (according to your particular game)
-3. Change your `LauncherArgs` to one of the following strings:
+* Make sure you're using the right `LauncherPath` EXE (`Battle.net.exe` in this case)
+* Fill in the correct `GamePath` (according to your particular game)
+* Change your `LauncherArgs` to one of the following strings:
 
 | Game                 | LauncherArgs         |
 | -------------------- | -------------------- |
@@ -90,9 +90,9 @@ A: You'll need to point your `LauncherPath` to the file path of `upc.exe` instea
 __Q: How do I launch Rainbow Six: Siege with BattleEye through OSOL?__
 
 A: It should only take a few simple steps:
-1. Make sure you're using at least [OSOL v1.06a](https://github.com/WombatFromHell/OriginSteamOverlayLauncher/releases) or higher
-2. Setup OSOL normally, selecting your `RainbowSix_BE.exe` executable, then change the `MonitorPath` in the INI to the path of `RainbowSix.exe`
-3. Run OSOL as you normally would and it should work
+* Make sure you're using at least [OSOL v1.06a](https://github.com/WombatFromHell/OriginSteamOverlayLauncher/releases) or higher
+* Setup OSOL normally, selecting your `RainbowSix_BE.exe` executable, then change the `MonitorPath` in the INI to the path of `RainbowSix.exe`
+* Run OSOL as you normally would and it should work
 
 Note: This process should also work for any other games that use their own launcher to launch a different executable.
 
@@ -122,10 +122,10 @@ __Q: How do I get GOG Galaxy, OSOL, and Steam to play nicely with each other?__
 
 A: You'll need to do several things...
 
-1. Set the Launcher and Game EXE paths as normal (using `GalaxyClient.exe` as the launcher in this case)
-2. Set your `LauncherMode=LauncherOnly` in the OSOL ini file (created in the directory with the OSOL exe after running for the first time)
-3. Grab the GOG `gameId` (without [ and ] brackets) from the first line of `goglog.ini` in the root directory of your installed GOG game
-4. Change your `LauncherArgs` to look something like this: `LauncherArgs=/command=runGame /gameId=1495134320 /path=D:\Games\GOG Games\The Witcher 3 Wild Hunt GOTY\bin\x64\witcher3.exe`
+* Set the Launcher and Game EXE paths as normal (using `GalaxyClient.exe` as the launcher in this case)
+* Set your `LauncherMode=LauncherOnly` in the OSOL ini file (created in the directory with the OSOL exe after running for the first time)
+* Grab the GOG `gameId` (without [ and ] brackets) from the first line of `goglog.ini` in the root directory of your installed GOG game
+* Change your `LauncherArgs` to look something like this: `LauncherArgs=/command=runGame /gameId=1495134320 /path=D:\Games\GOG Games\The Witcher 3 Wild Hunt GOTY\bin\x64\witcher3.exe`
 
 ---
 
@@ -141,14 +141,14 @@ __Q: Can I use OSOL with native Steam games?__
 
 A: Yes. You may want/need to do this if you intend to take advantage of OSOL's CPU/Process Affinity and pre/post launch functionality when the game uses a third-party launcher (UPlay for instance). You'll need to do the following:
 
-1) Right click the game in the Steam library window - click "Create Desktop Shortcut"
-2) Right click the newly created game desktop shortcut (on your desktop) - click "Properties"
-3) Copy the contents of the "URL" field in the game shortcut. If you wish to use game-specific arguments you can do that in a later step
-4) Open your OSOL INI in the game directory - if this doesn't exist yet then run OSOL once within the game directory following the normal procedure
-5) Paste the contents of the "URL" field that you copied in step 3 into the `LauncherURI` option so that it looks something like: `LauncherURI=steam://rungameid/123456`
-6) Change the `LauncherMode` option in the OSOL INI to look like `LauncherMode=URI`
-7) Enter/Paste the game commandline arguments you want Steam to use when launching your game into the `GameArgs` OSOL INI option, like: `GameArgs=-arg0 -arg1 -foo_bar`
-8) Add the OSOL executable as a non-Steam game and run it as normal
+* Right click the game in the Steam library window - click "Create Desktop Shortcut"
+* Right click the newly created game desktop shortcut (on your desktop) - click "Properties"
+* Copy the contents of the "URL" field in the game shortcut. If you wish to use game-specific arguments you can do that in a later step
+* Open your OSOL INI in the game directory - if this doesn't exist yet then run OSOL once within the game directory following the normal procedure
+* Paste the contents of the "URL" field that you copied in step 3 into the `LauncherURI` option so that it looks something like: `LauncherURI=steam://rungameid/123456`
+* Change the `LauncherMode` option in the OSOL INI to look like `LauncherMode=URI`
+* Enter/Paste the game commandline arguments you want Steam to use when launching your game into the `GameArgs` OSOL INI option, like: `GameArgs=-arg0 -arg1 -foo_bar`
+* Add the OSOL executable as a non-Steam game and run it as normal
 
 ---
 
@@ -159,18 +159,18 @@ __Q: Can I use OSOL to bypass a launcher that authenticates the game using a tok
 
 A: As of v1.06h, sometimes this will work as long as the launcher/game fulfills certain requirements:
 
-1) If the game has a launcher it must be a different (separate) executable from the game
-2) Games that do not have a launcher that require authentication in-game will **NOT** work with this method
-3) The launcher must copy its token as a commandline string tacked onto the valid game executable (you can view this in Windows Task Manager by adding a "Command line" column in the Details tab by right-clicking the sortable column header)
+* If the game has a launcher it must be a different (separate) executable from the game
+* Games that do not have a launcher that require authentication in-game will **NOT** work with this method
+* The launcher must copy its token as a commandline string tacked onto the valid game executable (you can view this in Windows Task Manager by adding a "Command line" column in the Details tab by right-clicking the sortable column header)
 
 If the launcher meets these requirements you can do the following to enable ```CommandlineProxy```:
 
-1) Set the OSOL INI option ```CommandlineProxy=True```
-2) Launch and exit the launcher and game once via OSOL
-3) Check the OSOL log or the INI's ```DetectedCommandline``` option to make sure the token was properly copied
-4) Launch OSOL to double check that the game will launch properly with the copied token
-5) You can now leave ```CommandlineProxy=True``` and the launcher will automatically be skipped
-6) When you need a fresh token simply remove the value of ```DetectedCommandline``` and repeat from step 2 above
+* Set the OSOL INI option ```CommandlineProxy=True```
+* Launch and exit the launcher and game once via OSOL
+* Check the OSOL log or the INI's ```DetectedCommandline``` option to make sure the token was properly copied
+* Launch OSOL to double check that the game will launch properly with the copied token
+* You can now leave ```CommandlineProxy=True``` and the launcher will automatically be skipped
+* When you need a fresh token simply remove the value of ```DetectedCommandline``` and repeat from step 2 above
 
 **NOTE: _Escape from Tarkov_ was changed as of build ```0.6.0.861``` such that you are required to launch the game through the game's launcher.**
 
@@ -188,10 +188,10 @@ __Q: How can I use a pre-game utility with an emulator (like CEMU)?__
 
 A: Say you're using a utility like the Steam Controller Gyro for CemuHook utility (by @FrogTheFrog) to enable gyro functionality in CEMU and you want it to run before CEMU starts. Do the following:
 
-1) [Download the utility](https://github.com/FrogTheFrog/steam-gyro-for-cemuhook) and place it in anywhere you like, but rename it to `Steam Gyro For Cemuhook.exe`
-2) Run OSOL for the first time as normal, selecting the path to your `Cemu.exe` as your `GamePath`, and the path to `Steam Gyro For Cemuhook.exe` as your `LauncherPath`
-3) You can add `GameArgs` for Cemu to launch a particular game on startup by editing the OSOL INI, like: `GameArgs=-g <path to your game rpx file>`
-4) Add the OSOL executable to Steam as a non-Steam game and launch it from Steam as normal
+* [Download the utility](https://github.com/FrogTheFrog/steam-gyro-for-cemuhook) and place it in anywhere you like, but rename it to `Steam Gyro For Cemuhook.exe`
+* Run OSOL for the first time as normal, selecting the path to your `Cemu.exe` as your `GamePath`, and the path to `Steam Gyro For Cemuhook.exe` as your `LauncherPath`
+* You can add `GameArgs` for Cemu to launch a particular game on startup by editing the OSOL INI, like: `GameArgs=-g <path to your game rpx file>`
+* Add the OSOL executable to Steam as a non-Steam game and launch it from Steam as normal
 
 
 ---
