@@ -30,7 +30,7 @@ Note: If you have difficulties with the Epic Games Launcher overlay conflicting 
 
 __Q: How do I get a launcher URI for a particular game in the Epic Games Launcher?__
 
-A: Go into your Library panel, click the blue Cog icon on the game you want to get a URI for, and click "Create a shortcut". Go to your Desktop and find the newly created game shortcut, right-click it, click "Properties, and copy the full URL found there and paste it into your OSOL .ini file under the `LauncherURI=` variable.
+A: Go into your Library panel, click the blue Cog icon on the game you want to get a URI for, and click "Create a shortcut". Go to your Desktop and find the newly created game shortcut, right-click it, click "Properties", and copy the full URL found there and paste it into your OSOL .ini file under the `LauncherURI=` variable.
 
 Don't forget to change the `LauncherMode` variable to `LauncherMode=URI` or else OSOL will only use the launcher and game paths you've supplied.
 
