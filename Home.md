@@ -104,6 +104,18 @@ A: This is likely because of how BattlEye (UPlay) prevents Steam's D3D API hooks
 
 ---
 
+__Q: How do I launch titles that have an EAC pre-launcher (The Division 2, for example)?__
+
+A: You'll need to use the game's launcher URI found in the Uplay client. Not every game has one of these, but for those that do you can usually get it by doing the following:
+
+* Go into the Uplay client, right-click the installed game in your Games panel, and if there is an option labeled "Create desktop shortcut" you can get a URI for this title.
+* Click "Create desktop shortcut" for the title you wish to get the URI for, go to your desktop and a shortcut should have been created.
+* Right-click this shortcut, click "Properties", and copy and paste the URL found there to your OSOL .ini file under the `LauncherURI=` variable.
+* Make sure to change `LauncherMode` in the OSOL .ini to `LauncherMode=URI` in order for the previous changes to be used for this game shortcut.
+* Follow the normal OSOL launching procedures.
+
+---
+
 # GOG Galaxy instructions
 
 __Q: How do I get GOG Galaxy, OSOL, and Steam to play nicely with each other?__
