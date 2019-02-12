@@ -4,7 +4,7 @@ __Q: Why do I get poor Steam overlay performance only when using OSOL with third
 
 A: This is actually a bug with Steam's overlay when hooking into GPU accelerated launchers. To mitigate this performance issue you'll need to experiment with `PreGameLauncherWaitTime` in the OSOL .ini (found in the directory where it is run from). By default it is set to 12 seconds, lowering it (at first) to around 6 may reduce the performance issue in the overlay, but if it doesn't you might try raising the value above 12.
 
-__Q: OSOL closes my game/launcher after the game has been running? Can I prevent this?__
+__Q: OSOL closes my game/launcher while the game is still running? Can I prevent this?__
 
 A: This is usually due to anti-cheat pre-launchers like BattleEye and EAC. You need to be running **OSOL v1.07g** or higher in order to prevent this behavior. OSOL v1.07g or above allow tuning how long a target process is allowed to "stabilize" before OSOL decides what the process ID (PID) should be. This setting is found in the OSOL .ini in the directory you've run OSOL from under the variable `ProcessAcquisitionAttempts`. Changing the default of `5` to a higher number lets OSOL wait a longer period of time (useful for slower machines using mechanical hard-drives), setting it to a lower number tells OSOL to wait less before deciding on a PID.
 
