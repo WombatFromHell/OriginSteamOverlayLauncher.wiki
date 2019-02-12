@@ -6,7 +6,7 @@ A: This is actually a bug with Steam's overlay when hooking into GPU accelerated
 
 __Q: OSOL closes my game/launcher while the game is still running? Can I prevent this?__
 
-A: This is usually due to anti-cheat pre-launchers like BattleEye and EAC. You need to be running **OSOL v1.07g** or higher in order to prevent this behavior. OSOL v1.07g or above allow tuning how long a target process is allowed to "stabilize" before OSOL decides what the process ID (PID) should be. This setting is found in the OSOL .ini in the directory you've run OSOL from under the variable `ProcessAcquisitionAttempts`. Changing the default of `5` to a higher number lets OSOL wait a longer period of time (useful for slower machines using mechanical hard-drives), setting it to a lower number tells OSOL to wait less before deciding on a PID.
+A: This is usually due to anti-cheat pre-launchers like BattleEye and EAC. You need to be running **OSOL v1.07g** or higher in order to prevent this behavior. OSOL v1.07g or above allows tuning how long a target process is allowed to "stabilize" before OSOL decides what the process ID (PID) should be. This setting is found in the OSOL .ini in the directory you've run OSOL from under the variable `ProcessAcquisitionAttempts`. Changing the default of `5` to a higher number lets OSOL wait a longer period of time (useful for slower machines using mechanical hard-drives), setting it to a lower number tells OSOL to wait less before deciding on a PID.
 
 ---
 
