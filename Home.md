@@ -62,9 +62,9 @@ A: You'll need to modify `LauncherArgs` in the INI, but _make sure you're runnin
 | Destiny 2            | --exec="launch DST2" |
 | CoD:BO4              | --exec="launch VIPR" |
 
+__*NOTE (as of 5/11/2019): Battle.net/Blizzard Launcher now runs Diablo 3 from `<Diablo 3 install folder>\x64\Diablo III64.exe` NOT `<Diablo 3 install folder>\Diablo III.exe`. Make sure you update your `GamePath` variable in the OSOL INI!*__
 
 ---
-
 __Q: I can't get Destiny 2 to work with Steam using OSOL!__
 
 A: By design, Destiny 2 blocks all attempts by third party software to hook an overlay into it including Steam's Big Picture Mode. You must use either [GloSC](https://alia5.github.io/GloSC/) or a Desktop configuration (in BPM or Steam controller settings) in order to control Destiny 2 with your Steam Controller or Steam Input supported device.
