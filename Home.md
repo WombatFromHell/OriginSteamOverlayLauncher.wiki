@@ -48,6 +48,7 @@ A: You'll need to modify `LauncherArgs` in the INI, but _make sure you're runnin
 
 * Make sure you're using the right `LauncherPath` EXE (`Battle.net.exe` in this case)
 * Fill in the correct `GamePath` (according to your particular game)
+  - __NOTE (as of 5/11/2019): Battle.net/Blizzard Launcher now runs Diablo 3 from `<Diablo 3 install folder>\x64\Diablo III64.exe` *NOT* `<Diablo 3 install folder>\Diablo III.exe`. Make sure you update your `GamePath` variable in the OSOL INI!__
 * Change your `LauncherArgs` to one of the following strings:
 
 | Game                 | LauncherArgs         |
@@ -61,8 +62,6 @@ A: You'll need to modify `LauncherArgs` in the INI, but _make sure you're runnin
 | Diablo 3             | --exec="launch D3"   |
 | Destiny 2            | --exec="launch DST2" |
 | CoD:BO4              | --exec="launch VIPR" |
-
-__*NOTE (as of 5/11/2019): Battle.net/Blizzard Launcher now runs Diablo 3 from `<Diablo 3 install folder>\x64\Diablo III64.exe` NOT `<Diablo 3 install folder>\Diablo III.exe`. Make sure you update your `GamePath` variable in the OSOL INI!*__
 
 ---
 __Q: I can't get Destiny 2 to work with Steam using OSOL!__
