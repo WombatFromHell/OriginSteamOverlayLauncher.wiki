@@ -12,23 +12,21 @@ A: This is usually due to anti-cheat pre-launchers like BattleEye and EAC. You n
 
 # Epic Games Launcher instructions
 
-__Q: How do I launch Fortnight from Steam and have OSOL manage the Epic Games Launcher?__
+__Q: How do I launch Fortnight (or other EGL games) from Steam using OSOL?__
 
 A: You'll need to do the following:
 
-* Use the path to `FortniteClient-Win64-Shipping.exe` (under `PATH-TO-FORTNITE\FortniteGame\Binaries\Win64`) as your game executable.
-* Use the path to `EpicGamesLauncher.exe` (under `%PROGRAMFILES(X86)%\Epic Games\Launcher\Portal\Binaries\Win64`) as your Launcher executable in OSOL.
+* Launch Epic Games Launcher, click the game's Gear icon in your library, and click "Create a Shortcut".
+* Look on your desktop for the shortcut that was just created, right-click it, click "Properties", and copy the URL found in the "URL" field.
+* Run OSOL and select the game's executable (something like: `PATH-TO-FORTNITE\FortniteGame\Binaries\Win64\FortniteClient-Win64-Shipping.exe`, as an example).
+* Next, select your `EpicGamesLauncher.exe` (under `%PROGRAMFILES(X86)%\Epic Games\Launcher\Portal\Binaries\Win64`) as your Launcher executable in OSOL, and then confirm the dialog reminder telling you restart OSOL.
+* Edit the `OriginSteamOverlayLauncher.ini` that was just created in the directory you're running OSOL from.
+* Paste the URL you copied earlier after the `LauncherURI=` variable in the .ini file.
+* Change `LauncherMode=Normal` to `LauncherMode=URI`.
 * Add the path to the OSOL executable you just configured to your Steam client as a non-Steam game.
-* Next, you'll need to add/change the following lines in the OSOL .ini file (found in the same directory as the OSOL .exe):
+* Run your newly created game shortcut from Steam and OSOL should now manage the EGL launcher for that game.
 
-```
-LauncherURI=com.epicgames.launcher://apps/Fortnite?action=launch&silent=true
-...
-[Options]
-LauncherMode=URI
-```
-
-Note: If you have difficulties with the Epic Games Launcher overlay conflicting with Steam you may have to disable it (this applies more to AMD GPU users) when launching Fortnight via Steam.
+Note: If you have difficulties with the Epic Games Launcher overlay conflicting with Steam you may have to disable it (this applies more to AMD GPU users) when launching EGL games via Steam.
 
 ---
 
