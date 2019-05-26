@@ -195,6 +195,22 @@ A: Say you're using a utility like the Steam Controller Gyro for CemuHook utilit
 * You can add `GameArgs` for Cemu to launch a particular game on startup by editing the OSOL INI, like: `GameArgs=-g <path to your game rpx file>`
 * Add the OSOL executable to Steam as a non-Steam game and launch it from Steam as normal
 
+---
+
+# OSOL with GloSC
+
+__Q: How can I use GloSC and OSOL together?__
+
+A: The most robust way is to do something like the following:
+
+  - Open the GloSC configurator, click the `Create New` button.
+  - Check `Launch game`, click the `...` button next to `Path` and select the path to the executable of OSOL you wish to use for this shortcut.
+  - Make sure `Close shortcut when launched application closes` is checked.
+  - Name this GloSC shortcut whatever you like, then click `Save` at the bottom of the Config section for this shortcut.
+  - Click the `Add all to Steam` button.
+  - Next, open the executable of OSOL that you chose earlier.
+  - Follow the normal instructions for setting up OSOL with your launcher/game.
+  - Use the non-Steam game shortcut that GloSC added to Steam earlier to launch your game.
 
 ---
 
