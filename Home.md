@@ -14,7 +14,7 @@ A: This is usually due to anti-cheat pre-launchers like BattleEye and EAC. You n
 
 __Q: How do I launch Fortnight (or other EGL games) from Steam using OSOL?__
 
-A: There are one of two ways you can launch EGL games:
+A: There are two ways you can launch EGL games:
 
 __Method 1 (using the launcher):__
 * Launch Epic Games Launcher, click the game's Gear icon in your library, and click "Create a Shortcut".
@@ -30,7 +30,7 @@ __Method 1 (using the launcher):__
 __Method 2 (not using the launcher):__
 * Many games on EGL are DRM-free or do not require EGL to be running when the game is launched. Because of this, you can simply follow the normal instructions for using OSOL with EGL, but if this method does not work feel free to try the Method 1 above:
   - Run OSOL, and select the path to the game executable, and the path to the EGL executable (see above).
-  - Add the path to this OSOL executable you've just configured to Steam as a non-Steam game.
+  - Add the path to the OSOL executable you've just configured to Steam as a non-Steam game.
   - Name this non-Steam game shortcut whatever you like and use this shortcut to launch your game.
 
 Note: If you have difficulties with the Epic Games Launcher overlay conflicting with Steam you may have to disable it (this applies more to AMD GPU users) when launching EGL games via Steam.
