@@ -14,8 +14,9 @@ A: This is usually due to anti-cheat pre-launchers like BattleEye and EAC. You n
 
 __Q: How do I launch Fortnight (or other EGL games) from Steam using OSOL?__
 
-A: You'll need to do the following:
+A: There are one of two ways you can launch EGL games:
 
+__Method 1 (using the launcher):__
 * Launch Epic Games Launcher, click the game's Gear icon in your library, and click "Create a Shortcut".
 * Look on your desktop for the shortcut that was just created, right-click it, click "Properties", and copy the URL found in the "URL" field.
 * Run OSOL and select the game's executable (something like: `PATH-TO-FORTNITE\FortniteGame\Binaries\Win64\FortniteClient-Win64-Shipping.exe`, as an example).
@@ -26,15 +27,13 @@ A: You'll need to do the following:
 * Add the path to the OSOL executable you just configured to your Steam client as a non-Steam game.
 * Run your newly created game shortcut from Steam and OSOL should now manage the EGL launcher for that game.
 
+__Method 2 (not using the launcher):__
+* Many games on EGL are DRM or do not require EGL to be running when the game is launched. Because of this, you can simply follow the normal instructions for using OSOL with EGL, but if this method does not work feel free to try the Method 1 above:
+  - Run OSOL, and select the path to the game executable, and the path to the EGL executable (see above).
+  - Add the path to this OSOL executable you've just configured to Steam as a non-Steam game.
+  - Name this non-Steam game shortcut whatever you like and use this shortcut to launch your game.
+
 Note: If you have difficulties with the Epic Games Launcher overlay conflicting with Steam you may have to disable it (this applies more to AMD GPU users) when launching EGL games via Steam.
-
----
-
-__Q: How do I get a launcher URI for a particular game in the Epic Games Launcher?__
-
-A: Go into your Library panel, click the blue Cog icon on the game you want to get a URI for, and click "Create a shortcut". Go to your Desktop and find the newly created game shortcut, right-click it, click "Properties", and copy the full URL found there and paste it into your OSOL .ini file under the `LauncherURI=` variable.
-
-Don't forget to change the `LauncherMode` variable to `LauncherMode=URI` or else OSOL will only use the launcher and game paths you've supplied.
 
 ---
 
