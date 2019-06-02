@@ -153,30 +153,6 @@ A: Yes. You may want/need to do this if you intend to take advantage of OSOL's C
 
 ---
 
-# Authenticating Launcher instructions
-###### (Examples are: Escape from Tarkov, Epic Games Launcher, and some MMORPGs)
-
-__Q: Can I use OSOL to bypass a launcher that authenticates the game using a token?__
-
-A: As of v1.06h, sometimes this will work as long as the launcher/game fulfills certain requirements:
-
-* If the game has a launcher it must be a different (separate) executable from the game
-* Games that do not have a launcher that require authentication in-game will **NOT** work with this method
-* The launcher must copy its token as a commandline string tacked onto the valid game executable (you can view this in Windows Task Manager by adding a "Command line" column in the Details tab by right-clicking the sortable column header)
-
-If the launcher meets these requirements you can do the following to enable ```CommandlineProxy```:
-
-* Set the OSOL INI option ```CommandlineProxy=True```
-* Launch and exit the launcher and game once via OSOL
-* Check the OSOL log or the INI's ```DetectedCommandline``` option to make sure the token was properly copied
-* Launch OSOL to double check that the game will launch properly with the copied token
-* You can now leave ```CommandlineProxy=True``` and the launcher will automatically be skipped
-* When you need a fresh token simply remove the value of ```DetectedCommandline``` and repeat from step 2 above
-
-**NOTE: _Escape from Tarkov_ was changed as of build ```0.6.0.861``` such that you are required to launch the game through the game's launcher.**
-
----
-
 # Emulator and Master Launcher instructions
 
 __Q: Can I use emulators with OSOL to run support utilities or master launchers through Steam?__
