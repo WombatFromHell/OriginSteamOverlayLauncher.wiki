@@ -28,7 +28,7 @@ __Method 1 (using the launcher):__
 * Run your newly created game shortcut from Steam and OSOL should now manage the EGL launcher for that game.
 
 __Method 2 (not using the launcher):__
-* Many games on EGL are DRM or do not require EGL to be running when the game is launched. Because of this, you can simply follow the normal instructions for using OSOL with EGL, but if this method does not work feel free to try the Method 1 above:
+* Many games on EGL are DRM-free or do not require EGL to be running when the game is launched. Because of this, you can simply follow the normal instructions for using OSOL with EGL, but if this method does not work feel free to try the Method 1 above:
   - Run OSOL, and select the path to the game executable, and the path to the EGL executable (see above).
   - Add the path to this OSOL executable you've just configured to Steam as a non-Steam game.
   - Name this non-Steam game shortcut whatever you like and use this shortcut to launch your game.
