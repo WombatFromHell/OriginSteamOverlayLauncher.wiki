@@ -1,5 +1,3 @@
-You can find launcher specific instructions in their respective sections on the side bar.
-
 # General OSOL usage instructions:
 
 * Unpack the OSOL .exe file from the OSOL archive into the game directory (where the game's executable is located for example).
