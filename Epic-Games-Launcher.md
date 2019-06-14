@@ -1,6 +1,3 @@
-*These instructions are up to date as of version **v1.09e** on 6/13/2019.*
----
-
 __Q: How do I launch Fortnight (or other EGL games) from Steam using OSOL?__
 
 A: There are two ways you can launch EGL games:
