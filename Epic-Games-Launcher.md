@@ -1,3 +1,7 @@
+__IMPORTANT:__ If you experience issues launching EGL games using OSOL make sure OSOL is NOT running under any EGL game directory. Move the OSOL files to some other directory instead.
+
+---
+
 __Q: How do I launch Fortnight (or other EGL games) from Steam using OSOL?__
 
 A: There are two ways you can launch EGL games:
