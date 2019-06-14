@@ -15,4 +15,4 @@ A: The most robust way is to do something like the following:
 
 __Q: Can I use OSOL to run pre/post game commands or scripts as a sort-of standalone launcher?__
 
-A: Yes, absolutely! OSOL has support for running commands (optionally, with elevated privileges via the `ElevateExternals` .ini variable) before and after a chosen game using the `PreLaunchExecPath` and `PostGameExecPath` .ini variables.
+A: Yes, absolutely! OSOL only requires a valid `GamePath`, the `LauncherPath` is totally optional. OSOL also has support for running commands (optionally, with elevated privileges via the `ElevateExternals` .ini variable) before and after a chosen game using the `PreLaunchExecPath` and `PostGameExecPath` .ini variables.
