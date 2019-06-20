@@ -12,3 +12,9 @@ A: During the normal instructions for setting up OSOL, check the following:
 __Q: GOG Galaxy doesn't cloud sync my game saves when I'm launching from OSOL. What gives?__
 
 A: This is an intentional feature in GOG Galaxy; if an executable is running inside the game directory it will not cloud sync. The solution is to not put the OSOL executable inside the directory of the Game when launching GOG Galaxy through OSOL.
+
+---
+
+__Q: I'm trying to run The Witcher: Enhanced Edition Director's Cut and I can't seem to run the game without the Witcher launcher. Help!__
+
+A: Run the game from `<your path to The Witcher>\system\witcher.exe` instead of The Witcher launcher.
