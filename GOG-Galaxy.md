@@ -17,4 +17,4 @@ A: This is an intentional feature in GOG Galaxy; if an executable is running ins
 
 __Q: I'm trying to run The Witcher: Enhanced Edition Director's Cut and I can't seem to run the game without the Witcher launcher. Help!__
 
-A: Run the game from `<your path to The Witcher>\system\witcher.exe` instead of The Witcher launcher.
+A: Look for the real game executable under `<your path to The Witcher>\system\witcher.exe` instead of using the launcher .exe in the root game directory.
