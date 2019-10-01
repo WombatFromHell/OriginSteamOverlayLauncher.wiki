@@ -15,14 +15,14 @@ A: Follow the normal instructions for using OSOL then double check the following
 | HotS: PTR            | `--game="herot" --productcode="herot" --gamepath="C:\Path\To\Game.exe"`             |
 
 #### Older Battle.net Games:
-| Game                 | LauncherArgs         |
-| -------------------- | -------------------- |
-| CoD: BO4             | --exec="launch VIPR" |
-| CoD: MW              | --exec="launch ODIN" |
-| Diablo 3             | --exec="launch D3"   |
-| Heroes of the Storm  | --exec="launch Hero" |
-| Hearthstone          | --exec="launch WTCG" |
-| Overwatch            | --exec="launch Pro"  |
-| Starcraft 2          | --exec="launch S2"   |
-| Starcraft Remastered | --exec="launch S1"   |
-| World of Warcraft    | --exec="launch WoW"  |
+| Game                 | LauncherArgs           |
+| -------------------- | ---------------------- |
+| CoD: BO4             | `--exec="launch VIPR"` |
+| CoD: MW              | `--exec="launch ODIN"` |
+| Diablo 3             | `--exec="launch D3"`   |
+| Heroes of the Storm  | `--exec="launch Hero"` |
+| Hearthstone          | `--exec="launch WTCG"` |
+| Overwatch            | `--exec="launch Pro"`  |
+| Starcraft 2          | `--exec="launch S2"`   |
+| Starcraft Remastered | `--exec="launch S1"`   |
+| World of Warcraft    | `--exec="launch WoW"`  |
