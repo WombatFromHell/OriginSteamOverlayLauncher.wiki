@@ -6,13 +6,13 @@ A: Follow the normal instructions for using OSOL then double check the following
 * Change your `LauncherArgs` in the OSOL .ini (found in the directory you ran OSOL from) to one of the following strings:
 
 #### Newer Battle.net Games:
-| Game                 | LauncherArgs                                                                      |
-| -------------------- | --------------------------------------------------------------------------------- |
-| WoW: Classic         | --game="wow_classic" --productcode="wow_classic" --gamepath="C:\Path\To\Game.exe" |
-| WoW: PTR             | --game="wowt" --productcode="wowt" --gamepath="C:\Path\To\Game.exe"               |
-| Diablo 3: PTR        | --game="d3t" --productcode="d3t" --gamepath="C:\Path\To\Game.exe"                 |
-| Overwatch: PTR       | --game="prot" --productcode="prot" --gamepath="C:\Path\To\Game.exe"               |
-| HotS: PTR            | --game="herot" --productcode="herot" --gamepath="C:\Path\To\Game.exe"             |
+| Game                 | LauncherArgs                                                                        |
+| -------------------- | ----------------------------------------------------------------------------------- |
+| WoW: Classic         | `--game="wow_classic" --productcode="wow_classic" --gamepath="C:\Path\To\Game.exe"` |
+| WoW: PTR             | `--game="wowt" --productcode="wowt" --gamepath="C:\Path\To\Game.exe"`               |
+| Diablo 3: PTR        | `--game="d3t" --productcode="d3t" --gamepath="C:\Path\To\Game.exe"`                 |
+| Overwatch: PTR       | `--game="prot" --productcode="prot" --gamepath="C:\Path\To\Game.exe"`               |
+| HotS: PTR            | `--game="herot" --productcode="herot" --gamepath="C:\Path\To\Game.exe"`             |
 
 #### Older Battle.net Games:
 | Game                 | LauncherArgs         |
