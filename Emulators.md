@@ -4,7 +4,7 @@ __Q: Can I use emulators with OSOL to run support utilities or master launchers 
 
 A: Yes. You can add up to two support utilities as the `LauncherPath` and `PreLaunchExecPath` variables. However, only the `LauncherPath` executable will be tracked/closed automatically when the `GamePath` executable has exited.
 
-(Note for _v1.09f_: There is an outstanding issue with using a blank `LauncherPath` (launching a specific Cemu game for instance). Use the `SkipLauncher=True` variable found in the OSOL .ini as a workaround until this issue is resolved.)
+(__Note for _v1.09f___: There is an outstanding issue with using a blank `LauncherPath`. Use the `SkipLauncher=True` variable found in the OSOL .ini as a workaround until this issue is resolved in a future release.)
 
 ---
 
