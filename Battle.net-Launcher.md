@@ -6,13 +6,15 @@ A: Follow the normal instructions for using OSOL then double check the following
 * Change your `LauncherArgs` in the OSOL .ini (found in the directory you ran OSOL from) to one of the following strings:
 
 #### Newer Battle.net Games:
-| Game                 | LauncherArgs                                                                        |
-| -------------------- | ----------------------------------------------------------------------------------- |
-| Diablo 3: PTR        | `--game="d3t" --productcode="d3t" --gamepath="C:\Path\To\Game.exe"`                 |
-| HotS: PTR            | `--game="herot" --productcode="herot" --gamepath="C:\Path\To\Game.exe"`             |
-| Overwatch: PTR       | `--game="prot" --productcode="prot" --gamepath="C:\Path\To\Game.exe"`               |
-| WoW: Classic         | `--game="wow_classic" --productcode="wow_classic" --gamepath="C:\Path\To\Game.exe"` |
-| WoW: PTR             | `--game="wowt" --productcode="wowt" --gamepath="C:\Path\To\Game.exe"`               |
+_Note: the correct `--gamepath=` is the directory that contains the `... Launcher.exe` file (ex: `"C:\Games\Diablo III"`)._
+
+| Game                 | LauncherArgs                                                                    |
+| -------------------- | ------------------------------------------------------------------------------- |
+| Diablo 3: PTR        | `--game="d3t" --productcode="d3t" --gamepath="C:\Path\To\Game"`                 |
+| HotS: PTR            | `--game="herot" --productcode="herot" --gamepath="C:\Path\To\Game"`             |
+| Overwatch: PTR       | `--game="prot" --productcode="prot" --gamepath="C:\Path\To\Game"`               |
+| WoW: Classic         | `--game="wow_classic" --productcode="wow_classic" --gamepath="C:\Path\To\Game"` |
+| WoW: PTR             | `--game="wowt" --productcode="wowt" --gamepath="C:\Path\To\Game"`               |
 
 #### Older Battle.net Games:
 | Game                 | LauncherArgs           |
@@ -26,3 +28,4 @@ A: Follow the normal instructions for using OSOL then double check the following
 | Starcraft 2          | `--exec="launch S2"`   |
 | Starcraft Remastered | `--exec="launch S1"`   |
 | World of Warcraft    | `--exec="launch WoW"`  |
+
