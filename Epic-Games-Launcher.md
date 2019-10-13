@@ -22,4 +22,6 @@ __Method 2 (not using the launcher):__
   - Add the path to the OSOL executable you've just configured to Steam as a non-Steam game.
   - Name this non-Steam game shortcut whatever you like and use this shortcut to launch your game.
 
-Note: If you have difficulties with the Epic Games Launcher overlay conflicting with Steam you may have to disable it (this applies more to AMD GPU users) when launching EGL games via Steam.
+Notes:
+* Sometimes adding `-EpicPortal` to `GameArgs=` will help with launching games via EGL.
+* If you have difficulties with the Epic Games Launcher overlay conflicting with Steam you may have to disable it (this applies more to AMD GPU users) when launching EGL games via Steam.
