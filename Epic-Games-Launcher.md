@@ -23,5 +23,6 @@ __Method 2 (not using the launcher):__
   - Name this non-Steam game shortcut whatever you like and use this shortcut to launch your game.
 
 Notes:
+* __OSOL is not compatible with titles that use auth cookies (like _Borderlands 3_).__
 * Sometimes adding `-EpicPortal` to `GameArgs=` will help with launching games via EGL.
 * If you have difficulties with the Epic Games Launcher overlay conflicting with Steam you may have to disable it (this applies more to AMD GPU users) when launching EGL games via Steam.
