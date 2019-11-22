@@ -8,7 +8,8 @@ A: There are two ways you can launch EGL games:
 
 __Method 1 (using the `LauncherURI` method, RECOMMENDED):__
 * Launch Epic Games Launcher, click the "..." button of an installed game in your library, and click "Create a Shortcut".
-* Look on your desktop for the shortcut that was just created, right-click it, click "Properties", and copy the URL found in the "URL" field.
+* Look on your desktop for the shortcut that was just created, right-click it, click "Properties", and copy the URI found in the "URL" field.
+  - For example, this URI should look something like `com.epicgames.launcher://apps/Catnip?action=launch&silent=true` in the case of Borderlands 3.
 * Run OSOL and select the game's executable (something like: `PATH-TO-FORTNITE\FortniteGame\Binaries\Win64\FortniteClient-Win64-Shipping.exe`, as an example).
 * Next, select your `EpicGamesLauncher.exe` (under `%PROGRAMFILES(X86)%\Epic Games\Launcher\Portal\Binaries\Win64`) as your Launcher executable in OSOL, and then confirm the dialog reminder telling you restart OSOL.
 * Edit the `OriginSteamOverlayLauncher.ini` that was just created in the directory you're running OSOL from.
