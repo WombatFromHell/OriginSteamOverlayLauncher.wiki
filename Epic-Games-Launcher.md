@@ -18,7 +18,7 @@ __Method 1 (using the `LauncherURI` method, RECOMMENDED):__
 
 __Method 2 (using the `GamePath` method, if the above method fails to yield a URI):__
 * Many games on EGL are DRM-free or do not require EGL to be running when the game is launched. Because of this, you can simply follow the normal instructions for using OSOL with EGL, but if this method does not work feel free to try the Method 1 above:
-  - Run OSOL, and select the path to the game executable, and the path to the EGL executable (see above).
+  - Run OSOL, select the path to the game executable, and the path to the EGL executable (see above).
   - Add the path to the OSOL executable you've just configured to Steam as a non-Steam game.
   - Name this non-Steam game shortcut whatever you like and use this shortcut to launch your game.
 
