@@ -1,4 +1,4 @@
-__Q: How do I get GOG Galaxy, OSOL, and Steam to play nicely with each other?__
+__Q: How do I get GOG Galaxy/GOG Galaxy 2.0, OSOL, and Steam to play nicely with each other?__
 
 A: During the normal instructions for setting up OSOL, check the following:
 
