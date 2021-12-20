@@ -26,3 +26,9 @@ __Method 2 (using the `GamePath` method, if the above method fails to yield a UR
 Notes:
 * When using the `GamePath` method above, sometimes adding `-EpicPortal` to `GameArgs=` will help with launching games via EGL.
 * If you have difficulties with the Epic Games Launcher overlay conflicting with Steam you may have to disable it (this applies more to AMD GPU users) when launching EGL games via Steam.
+
+---
+
+__Q: I'm trying to launch an EGL game using OSOL and I'm getting an error telling me to run it from EGL. How do I fix this?__ _(Applies to FF7 Remake)_
+
+A: Disable the "Run When My Computer Starts" option in the EGL settings and close the launcher before initially using your OSOL shortcut.
